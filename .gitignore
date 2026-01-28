@@ -1,0 +1,4 @@
+chroma_store/
+edgar.db
+__pycache__/
+.git
